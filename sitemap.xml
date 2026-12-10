@@ -536,6 +536,8 @@
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Cache/Redis/</loc>
   </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Cache/redisEnterprise-databases-accessPolicyAssignments/</loc>
+  </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Cache/redisEnterprise-databases/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Cache/redisEnterprise-migrations/</loc>
@@ -706,6 +708,8 @@
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Compute/images/</loc>
   </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Compute/interconnectBlocks/</loc>
+  </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Compute/proximityPlacementGroups/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Compute/restorePointCollections-restorePoints/</loc>
@@ -871,12 +875,6 @@
     <loc>http://policyalias.mats.codes/Microsoft.CostManagement/ScheduledActions/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.CostManagement/Views/</loc>
-  </url><url>
-    <loc>http://policyalias.mats.codes/Microsoft.CustomProviders/</loc>
-  </url><url>
-    <loc>http://policyalias.mats.codes/Microsoft.CustomProviders/associations/</loc>
-  </url><url>
-    <loc>http://policyalias.mats.codes/Microsoft.CustomProviders/resourceProviders/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Dashboard/</loc>
   </url><url>
@@ -1103,6 +1101,8 @@
     <loc>http://policyalias.mats.codes/Microsoft.DBforPostgreSQL/flexibleServers-configurations/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.DBforPostgreSQL/flexibleServers-databases/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.DBforPostgreSQL/flexibleServers-dbAgents/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.DBforPostgreSQL/flexibleServers-firewallRules/</loc>
   </url><url>
@@ -1442,9 +1442,17 @@
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.DurableTask/</loc>
   </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.DurableTask/schedulers-failoverInstances/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.DurableTask/schedulers-privateEndpointConnections/</loc>
+  </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.DurableTask/schedulers-retentionpolicies/</loc>
   </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.DurableTask/schedulers-taskhubs-taskqueues/</loc>
+  </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.DurableTask/schedulers-taskhubs/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.DurableTask/schedulers-transparentDataEncryptions/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.DurableTask/schedulers/</loc>
   </url><url>
@@ -2034,7 +2042,11 @@
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/applicationGatewayWebApplicationFirewallPolicies/</loc>
   </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Network/applicationSecurityGroups-addressPrefixSets/</loc>
+  </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/applicationSecurityGroups/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Network/authenticationPolicies/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/azureFirewalls/</loc>
   </url><url>
@@ -2110,15 +2122,23 @@
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/expressRouteGateways/</loc>
   </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Network/expressRouteLags-authorizations/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Network/expressRouteLags/</loc>
+  </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/expressRoutePorts-authorizations/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/expressRoutePorts/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Network/firewallPolicies-kubeSelectorGroups/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/firewallPolicies-ruleCollectionGroups/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/firewallPolicies-ruleGroups/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/firewallPolicies/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Network/firstPartyServiceTags/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/frontDoors-backendPools/</loc>
   </url><url>
@@ -2127,6 +2147,8 @@
     <loc>http://policyalias.mats.codes/Microsoft.Network/frontdoors/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/frontdoorWebApplicationFirewallPolicies/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Network/interconnectGroups/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/ipAllocations/</loc>
   </url><url>
@@ -2153,6 +2175,8 @@
     <loc>http://policyalias.mats.codes/Microsoft.Network/networkManagerConnections/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/networkManagers-connectivityConfigurations/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Network/networkmanagers-ipampools-staticcidrs/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/networkManagers-ipamPools/</loc>
   </url><url>
@@ -2209,6 +2233,8 @@
     <loc>http://policyalias.mats.codes/Microsoft.Network/networkVirtualAppliances-networkVirtualApplianceConnections/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/networkVirtualAppliances/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Network/networkWatchers-connectionAnalyzers/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/networkWatchers-connectionMonitors/</loc>
   </url><url>
@@ -2278,6 +2304,8 @@
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/virtualHubs-bgpConnections/</loc>
   </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Network/virtualHubs-connectionPolicies/</loc>
+  </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/virtualHubs-hubRouteTables/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/virtualHubs-hubVirtualNetworkConnections/</loc>
@@ -2291,6 +2319,10 @@
     <loc>http://policyalias.mats.codes/Microsoft.Network/virtualHubs-routingIntent/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/virtualHubs/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Network/virtualNetworkAppliances-capabilities/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.Network/virtualNetworkAppliances/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.Network/virtualNetworkGateways-natRules/</loc>
   </url><url>
