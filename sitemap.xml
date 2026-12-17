@@ -226,6 +226,8 @@
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.App/containerapps-authconfigs/</loc>
   </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.App/containerapps-privateendpointconnections/</loc>
+  </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.App/containerapps-sourcecontrols/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.App/containerApps/</loc>
@@ -253,6 +255,10 @@
     <loc>http://policyalias.mats.codes/Microsoft.App/managedenvironments-storages/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.App/managedEnvironments/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.App/sandboxGroups-vnetConnections/</loc>
+  </url><url>
+    <loc>http://policyalias.mats.codes/Microsoft.App/sandboxGroups/</loc>
   </url><url>
     <loc>http://policyalias.mats.codes/Microsoft.App/sessionPools/</loc>
   </url><url>
